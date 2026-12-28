@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Михаил и Анна · Свадебное приглашение · Демо</title>
+  <link rel="preload" href="assets/cormorant.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Разделы приглашения">
+      <button data-section="invite">Приглашение</button>
+      <button data-section="place">Место</button>
+      <button data-section="plan">Программа</button>
+      <button data-section="details">Детали</button>
+    </nav>
+    <div class="cover">
+      <div class="label">Приглашение на свадьбу</div>
+      <h1>Михаил <i>&amp;</i> Анна</h1>
+      <time class="date" datetime="2027-08-21T16:00:00+03:00">21 августа 2027</time>
+      <button class="open" data-section="invite">Открыть приглашение <span>↓</span></button>
+    </div>
+  </header>
+  <main>
+    <section id="invite" tabindex="-1">
+      <div class="label">Для вас</div>
+      <div aria-live="polite">
+        <h2 id="greeting">Дорогие родные и друзья!</h2>
+        <p id="guest"></p>
+      </div>
+      <p>В этот августовский вечер мы скажем друг другу «да». Хотим обнять вас, поднять вместе первый бокал и танцевать до темноты. Будем счастливы разделить с вами день нашей свадьбы!</p>
+      <div class="calendar"></div>
+      <div class="label" id="remaining">До нашей встречи</div>
+      <div id="timer" role="timer"></div>
+    </section>
+    <div class="band">
+      <section id="place" tabindex="-1">
+        <div class="label">Место встречи</div>
+        <h2>Усадьба «Архангельское»</h2>
+        <p>Московская область, городской округ Красногорск, посёлок Архангельское</p>
+        <a href="https://yandex.ru/maps/?text=Музей-усадьба+Архангельское+Красногорск" target="_blank" rel="noreferrer">Открыть в Яндекс Картах ↗</a>
+      </section>
+      <section id="plan" tabindex="-1">
+        <div class="label">Программа дня</div>
+        <dl>
+          <dt>16:00</dt><dd>Встреча гостей</dd>
+          <dt>16:30</dt><dd>Церемония</dd>
+          <dt>17:30</dt><dd>Праздничный ужин</dd>
+          <dt>20:00</dt><dd>Танцы в саду</dd>
+          <dt>22:00</dt><dd>Свадебный торт</dd>
+        </dl>
+      </section>
+    </div>
+    <section id="details" tabindex="-1">
+      <div class="label">Детали вечера</div>
+      <h2>Дресс-код</h2>
+      <p>Если вам близки эти оттенки, будем рады увидеть их в ваших нарядах. Для прогулки по саду выбирайте удобную обувь.</p>
+      <div class="colors" role="img" aria-label="Шалфей, олива, песочный, персиковый и терракота">
+        <b></b><b></b><b></b><b></b><b></b>
+      </div>
+      <h2>Пожелания</h2>
+      <p>Вместо букета привезите открытку с парой тёплых слов. В первую годовщину мы откроем их и вспомним этот вечер.</p>
+      <p>Если остались вопросы, напишите нам в том же чате, где вы получили приглашение.</p>
+      <h2>До встречи!</h2>
+      <button data-section="top">Вернуться наверх ↑</button>
+    </section>
+  </main>
+  <footer>Демонстрационная версия · Имена, дата, место и программа приведены для примера.</footer>
+</body>
+</html>

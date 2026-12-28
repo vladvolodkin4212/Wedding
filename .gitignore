@@ -1,0 +1,12 @@
+*.csv
+!tools/example.csv
+*.xlsx
+*.xls
+*.ods
+*.key
+*.env
+private/
+.venv/
+__pycache__/
+.vscode/
+.DS_Store
